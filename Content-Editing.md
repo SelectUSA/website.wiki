@@ -15,12 +15,19 @@
 1. Open the folder directory
 2. (Using Prose) Click "New File" 
 3. Add some YAML Front matter to the header of the file: 
+
 `---`
+
 `permalink: "selectusa-leadership.html"`
+
 `layout: default`
+
 `title: SelectUSA Leadership`
+
 `published: true`
+
 `---`
+
 4. Add content to the file, preferably in markdown (html also accepted). 
 5. Preview, save, and commit changes. 
 
