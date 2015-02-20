@@ -6,5 +6,5 @@ The site is broken up in these folders along with standard html files:
 
 **_layouts** - various templates 
 
-**_includes ** - Editable sections (ex. herobox, Summit Registration box, Map) 
+**_includes** - Editable sections (ex. herobox, Summit Registration box, Map) 
 
