@@ -1,5 +1,3 @@
-##Using Prose
-
 1. Access [Prose.io](http://prose.io/) 
 2. Authorize on Github using the [selectusaAdmin](https://github.com/selectusaAdmin) account
 3. Open the Website repository
