@@ -2,9 +2,9 @@ Jekyll is a simple, blog-aware, static site generator. It takes a template direc
 
 The site is broken up in these folders along with standard html files:
 
-**_posts** - main content edited in Markdown (also organized by content type: Testimonials, Industries, Events) 
+[**_posts**](https://github.com/SelectUSA/website/tree/gh-pages/_posts) - main content edited in Markdown (also organized by content type: Testimonials, Industries, Events) 
 
-**_layouts** - various templates 
+[**_layouts**](https://github.com/SelectUSA/website/tree/gh-pages/_layouts) - various templates 
 
-**_includes** - Editable sections (ex. herobox, Summit Registration box, Map) 
+[**_includes**](https://github.com/SelectUSA/website/tree/gh-pages/_includes) - Editable sections (ex. herobox, Summit Registration box, Map) 
 
