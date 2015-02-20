@@ -15,3 +15,10 @@
 8. Save & Commit the changes 
 
 9. Visit the live page to see changes (may take up to 5 minutes) 
+
+
+##Editing Herobox 
+
+##Editing Summit Banner
+
+##Editing Map
