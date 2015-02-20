@@ -17,8 +17,17 @@
 9. Visit the live page to see changes (may take up to 5 minutes) 
 
 
-##Editing Herobox 
+###Editing Herobox 
 
-##Editing Summit Banner
+1. 
+2. 
 
-##Editing Map
+###Editing Summit Banner
+
+1. 
+2. 
+
+###Editing Map
+
+1. 
+2. 
