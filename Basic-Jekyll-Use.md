@@ -2,7 +2,7 @@ Jekyll is a simple, blog-aware, static site generator. It takes a template direc
 
 The site is broken up in these folders along with standard html files:
 
-**_posts** - main content (also organized by content type: Testimonials, Industries, Events) 
+**_posts** - main content edited in Markdown (also organized by content type: Testimonials, Industries, Events) 
 
 **_layouts** - various templates 
 
