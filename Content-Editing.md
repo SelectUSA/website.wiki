@@ -10,6 +10,20 @@
 8. Save & Commit the changes 
 9. Visit the live page to see changes (may take up to 5 minutes) 
 
+####Creating New Pages
+
+1. Open the folder directory
+2. (Using Prose) Click "New File" 
+3. Add some YAML Front matter to the header of the file: 
+`---`
+`permalink: "selectusa-leadership.html"`
+`layout: default`
+`title: SelectUSA Leadership`
+`published: true`
+`---`
+4. Add content to the file, preferably in markdown (html also accepted). 
+5. Preview, save, and commit changes. 
+
 ####Replacing Herobox Images
 
 1. Use the Photoshop template to format images to a consistent look and feel
