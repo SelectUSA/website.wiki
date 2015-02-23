@@ -6,7 +6,7 @@
 
 `---`
 
-`permalink: "selectusa-leadership.html"`
+`permalink: "events/selectusa-leadership.html"`
 
 `layout: default`
 
