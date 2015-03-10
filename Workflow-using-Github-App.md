@@ -1,8 +1,4 @@
-1. Download the Github App:
-
-**[Windows](https://windows.github.com/)** 
-
-**[Mac](https://mac.github.com/)** 
+1. Download the Github App: **[Windows](https://windows.github.com/)** **[Mac](https://mac.github.com/)** 
 
 2. Clone the repo to Desktop. Use the button from the home screen: https://github.com/SelectUSA/website
 
