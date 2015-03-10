@@ -4,7 +4,7 @@
 
 3. Open the repo in the Github App (right-click on the repo and open the folder locally to see the file directory). From here, you can edit files and do just about anything. (drop pdfs and docs in the "Documents" folder)
 
-4. Once you finish making changes, you will the changes appear in the Github App. Then you just need to Commit and Sync your changes. 
+4. Once you finish making changes, you will see the changes appear in the Github App. Then you just need to Commit and Sync your changes. 
 
 
 
