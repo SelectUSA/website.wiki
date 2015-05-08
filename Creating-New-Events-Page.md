@@ -6,23 +6,56 @@
 
 `---`
 
-`permalink: "events/selectusa-leadership.html"`
+`permalink: "events/selectusa-bio-2015.html"`
 
-`layout: default`
+`layout: sidebar`
 
-`title: SelectUSA Leadership`
+`title: SelectUSA at BIO 2015`
 
-`date-display-start: Mon, 03/23/2015`  - Required
+`date-display-start: June 15`   - Required
 
-`date-display-end: Tue, 03/24/2015` - Optional
+`date-display-end: 18, 2015`   - If event is one day only, duplicate date-display-start here
 
-`location-value:  Washington, DC`  - Required - Additional cities can be added using a comma.
+`calendar-start: 2015-06-15`
 
-`section: events` - Required
+`calendar-end: 2015-06-18`
+
+`location-value: Philadelphia, PA`   - Required - Additional cities can be added using a comma.
+
+`location-type: Domestic`   - Choose from International, Domestic, and Online
+
+`section: events`
 
 `published: true`
 
 `---`
 
 4. Add content to the file, preferably in markdown (html also accepted). 
+
+**Icon list:**
+
+![Date](https://google.github.io/material-design-icons/action/svg/ic_event_24px.svg "Date")
+
+`![Date](https://google.github.io/material-design-icons/action/svg/ic_event_24px.svg "Date") {{ page.date-display-start}} – {{ page.date-display-end}}`
+
+![Location](http://google.github.io/material-design-icons/social/svg/ic_location_city_24px.svg "Location")
+
+`![Location](http://google.github.io/material-design-icons/social/svg/ic_location_city_24px.svg "Location") {{ page.location-value }}`
+
+![Contact](https://google.github.io/material-design-icons/action/svg/ic_question_answer_24px.svg "Contact")
+
+`![Contact](https://google.github.io/material-design-icons/action/svg/ic_question_answer_24px.svg "Contact") Please contact [First Last](mailto:first.last@trade.gov) for more information on the event`
+
+![Time](http://google.github.io/material-design-icons/action/svg/ic_schedule_24px.svg "Time")
+
+`![Time](http://google.github.io/material-design-icons/action/svg/ic_schedule_24px.svg "Time") Time & Date`
+
+![Room](http://google.github.io/material-design-icons/action/svg/ic_room_24px.svg "Room")
+
+`![Room](http://google.github.io/material-design-icons/action/svg/ic_room_24px.svg "Room") Room #`
+
+![RSVP](https://google.github.io/material-design-icons/content/svg/ic_send_24px.svg "RSVP")
+
+`![RSVP](https://google.github.io/material-design-icons/content/svg/ic_send_24px.svg "RSVP") To RSVP for the seminar, [submit this form](URL) by X date`
+
 5. Preview, save, and commit changes.
