@@ -34,28 +34,28 @@
 
 **Icon list:**
 
-![Date](https://google.github.io/material-design-icons/action/svg/ic_event_24px.svg "Date")
+![Date](https://google.github.io/material-design-icons/action/svg/design/ic_event_24px.svg "Date")
 
-`![Date](https://google.github.io/material-design-icons/action/svg/ic_event_24px.svg "Date") {{ page.date-display-start}} – {{ page.date-display-end}}`
+`![Date](https://google.github.io/material-design-icons/action/svg/design/ic_event_24px.svg "Date") {{ page.date-display-start}} – {{ page.date-display-end}}`
 
-![Location](http://google.github.io/material-design-icons/social/svg/ic_location_city_24px.svg "Location")
+![Location](http://google.github.io/material-design-icons/social/svg/design/ic_location_city_24px.svg "Location")
 
-`![Location](http://google.github.io/material-design-icons/social/svg/ic_location_city_24px.svg "Location") {{ page.location-value }}`
+`![Location](http://google.github.io/material-design-icons/social/svg/design/ic_location_city_24px.svg "Location") {{ page.location-value }}`
 
-![Contact](https://google.github.io/material-design-icons/action/svg/ic_question_answer_24px.svg "Contact")
+![Contact](https://google.github.io/material-design-icons/action/svg/design/ic_question_answer_24px.svg "Contact")
 
-`![Contact](https://google.github.io/material-design-icons/action/svg/ic_question_answer_24px.svg "Contact") Please contact [First Last](mailto:first.last@trade.gov) for more information on the event`
+`![Contact](https://google.github.io/material-design-icons/action/svg/design/ic_question_answer_24px.svg "Contact") Please contact [First Last](mailto:first.last@trade.gov) for more information on the event`
 
-![Time](http://google.github.io/material-design-icons/action/svg/ic_schedule_24px.svg "Time")
+![Time](http://google.github.io/material-design-icons/action/svg/design/ic_schedule_24px.svg "Time")
 
-`![Time](http://google.github.io/material-design-icons/action/svg/ic_schedule_24px.svg "Time") Time & Date`
+`![Time](http://google.github.io/material-design-icons/action/svg/design/ic_schedule_24px.svg "Time") Time & Date`
 
-![Room](http://google.github.io/material-design-icons/action/svg/ic_room_24px.svg "Room")
+![Room](http://google.github.io/material-design-icons/action/svg/design/ic_room_24px.svg "Room")
 
-`![Room](http://google.github.io/material-design-icons/action/svg/ic_room_24px.svg "Room") Room #`
+`![Room](http://google.github.io/material-design-icons/action/svg/design/ic_room_24px.svg "Room") Room #`
 
-![RSVP](https://google.github.io/material-design-icons/content/svg/ic_send_24px.svg "RSVP")
+![RSVP](https://google.github.io/material-design-icons/content/svg/design/ic_send_24px.svg "RSVP")
 
-`![RSVP](https://google.github.io/material-design-icons/content/svg/ic_send_24px.svg "RSVP") To RSVP for the seminar, [submit this form](URL) by X date`
+`![RSVP](https://google.github.io/material-design-icons/content/svg/design/ic_send_24px.svg "RSVP") To RSVP for the seminar, [submit this form](URL) by X date`
 
 5. Preview, save, and commit changes.
