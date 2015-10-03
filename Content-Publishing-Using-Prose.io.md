@@ -3,7 +3,7 @@
 1. Go to [Prose.io](http://prose.io/).
 2. Authorize on Github using the [selectusaAdmin](https://github.com/selectusaAdmin) account.
 3. Open the repository called **Website**.
-4. Choose a file to edit or create a new file.
+4. Select a file to edit or create a new file.
 5. Enter content here. Use the Markdown editor to help format text/images/links. Here is a helpful cheatsheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 6. Click Preview button on right pane to preview the page. 
 7. Update the metadata (optional).
