@@ -5,10 +5,10 @@
 3. Open the repository called **Website**.
 4. Choose a file to edit or create a new file.
 5. Enter content here. Use the Markdown editor to help format text/images/links. Here is a helpful cheatsheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-6. Preview the changes by clicking preview button on right pane. 
+6. Click Preview button on right pane to preview the page. 
 7. Update the metadata (optional).
-8. Save & Commit the changes.
-9. Visit the live page to see changes. (may take up to 5 minutes) 
+8. Click Save & Commit button on right pane.
+9. Visit the live page on **http://selectusa.commerce.gov/your-new-page-permalink** to see changes (may take 5 minutes to load).
 
 ---
 
