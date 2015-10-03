@@ -12,7 +12,7 @@
 
 ---
 
-####Creating New Pages
+####Create a New Page:
 
 1. Open the folder directory.
 2. (Using Prose) Click "New File".
