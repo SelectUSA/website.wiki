@@ -26,7 +26,4 @@
 
 `title: SelectUSA Leadership`
 
-`published: true`
-
-6. Preview, save, and commit changes. 
- 
+`published: true` 
