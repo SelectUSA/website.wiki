@@ -27,3 +27,22 @@
 `title: SelectUSA Leadership`
 
 `published: true` 
+
+---
+
+####Replacing Slider Images
+ 
+1. Drop new images into the [images](https://github.com/SelectUSA/website/tree/gh-pages/images) folder.
+2. Open the [_includes](https://github.com/SelectUSA/website/tree/gh-pages/_includes) folder.
+3. Open the file called [slider](https://github.com/SelectUSA/website/blob/gh-pages/_includes/slider)
+4. Replace the image sources and descriptions with new images.
+
+####Updating Home Banner
+
+1. Open the [_includes](https://github.com/SelectUSA/website/tree/gh-pages/_includes) folder.
+2. Open the file called [home-banner](https://github.com/SelectUSA/website/blob/gh-pages/_includes/home-banner.html)
+3. Update the banner text.
+
+####Editing Events
+
+Visit this [page](https://github.com/SelectUSA/website/wiki/Creating-New-Events-Page).
