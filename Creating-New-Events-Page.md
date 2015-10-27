@@ -1,8 +1,12 @@
-####Creating New Event Pages
+####new events page
 
-1. Open the "events/_posts" folder
-2. (Using Prose) Click "New File" 
-3. Add some YAML Front matter to the header of the file (notice the additional meta data fields_: 
+1. Open the "events/_posts" folder.
+2. (Using Prose) Click "New File". 
+3. Name the page.
+4. Add content and save & commit the page. 
+5. Go back into the file and add the metadata in the metadata tab:
+
+Format:
 
 `---`
 
@@ -30,7 +34,22 @@
 
 `---`
 
-4. Add content to the file, preferably in markdown (html also accepted). 
+example:
+---
+permalink: "events/selectusa-hannover-messe-2016.html"
+layout: sidebar
+title: SelectUSA at Hannover Messe 2016
+date-display-start: April 25
+date-display-end: 29, 2016
+calendar-start: 2016-04-25
+calendar-end: 2016-04-29
+location-value: Hannover, Germany
+location-type: International
+section: events
+published: true
+---
+
+Add content to the file, preferably in markdown (html also accepted). 
 
 **Icon list:**
 
@@ -57,5 +76,3 @@
 ![RSVP](https://google.github.io/material-design-icons/content/svg/design/ic_send_24px.svg "RSVP")
 
 `![RSVP](https://google.github.io/material-design-icons/content/svg/design/ic_send_24px.svg "RSVP") To RSVP for the seminar, [submit this form](URL) by X date`
-
-5. Preview, save, and commit changes.
