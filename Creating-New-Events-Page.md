@@ -4,7 +4,8 @@
 2. (Using Prose) Click "New File". 
 3. Name the page.
 4. Add content and save & commit the page. 
-5. Go back into the file and add the metadata in the metadata tab:
+5. Reopen the file and add the metadata in the metadata tab:
+6. Save & commit. 
 
 Format:
 
@@ -32,21 +33,6 @@ Format:
 
 `published: true`
 
-`---`
-
-example:
-`---`
-`permalink: "events/selectusa-hannover-messe-2016.html"`
-`layout: sidebar`
-`title: SelectUSA at Hannover Messe 2016`
-`date-display-start: April 25`
-`date-display-end: 29, 2016`
-`calendar-start: 2016-04-25`
-`calendar-end: 2016-04-29`
-`location-value: Hannover, Germany`
-`location-type: International`
-`section: events`
-`published: true`
 `---`
 
 Add content to the file, preferably in markdown (html also accepted). 
